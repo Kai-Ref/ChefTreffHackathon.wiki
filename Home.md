@@ -1,4 +1,4 @@
 Welcome to the ChefTreffHackathon wiki!
 
-1. [[Link Text|Programming TODOs:]]
+1. [[Programming TODOs:|Programming TODOs:]]
 
